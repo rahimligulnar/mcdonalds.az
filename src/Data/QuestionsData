@@ -1,0 +1,400 @@
+export const CATEGORIES = ["Toyuq", "Kartof fri", "Mal əti", "Əlavə suallar"];
+
+export const questionsData = [
+  {
+    id: 1,
+    question: "McDonald’s üçün ətin təchizatçısı kimdir?",
+    answer:
+      "McDonald’s restoranları üçün ətin yeganə təchizatçısı “AzProtein Group” şirkətidir.",
+    category: "Mal əti",
+  },
+  {
+    id: 2,
+    question: "AzProtein şirkəti harada yerləşir?",
+    answer:
+      "İribuynuzlu heyvanların yetişdirildiyi ferma Azərbaycanın şimal bölgəsində yerləşir. Heyvanlar bu fermadan Buzovna qəsəbəsində yerləşən AzProtein zavoduna göndərilir.",
+    category: "Mal əti",
+  },
+  {
+    id: 3,
+    question:
+      "Baytarlıq nəzarəti kim tərəfindən və hansı tezliklə həyata keçirilir?",
+    answer:
+      "Fermada daimi olaraq baytar həkimlər tərəfindən aparılır.",
+    category: "Mal əti",
+  },
+  {
+    id: 4,
+    question:
+      "Heyvanlarda hormon və ya böyümə stimulyatorlarından istifadə olunurmu?",
+    answer:
+      "Xeyr, istifadə edilmir. Azərbaycanda hormonal böyümə stimulyatorlarının istifadəsi qadağandır. Fermer təsərrüfatlarında heyvan sağlamlığına ciddi nəzarət olunur.",
+    category: "Mal əti",
+  },
+  {
+    id: 5,
+    question: "Ətin hansı hissələrindən istifadə olunur?",
+    answer:
+      "Yalnız heyvanın ön və arxa dörddə-bir hissələrindən götürülmüş bütöv tikələrdən istifadə olunur.",
+    category: "Mal əti",
+  },
+  {
+    id: 6,
+    question: "Ətin keyfiyyəti necə yoxlanılır?",
+    answer:
+      "Burgerlərdə istifadə olunan bütün kotletlər yalnız 100% mal ətindən hazırlanır və yalnız “AzProtein” zavodundan tədarük olunur.",
+    category: "Mal əti",
+  },
+  {
+    id: 7,
+    question:
+      "Formax nədir — avadanlıq markasıdır, yoxsa istehsal xəttinin tipi?",
+    answer:
+      "Formax F26 — burger kotletlərini formalaşdırmaq üçün istifadə olunan avadanlığın modelidir. Bütün xətt ABŞ istehsalıdır.",
+    category: "Mal əti",
+  },
+  {
+    id: 8,
+    question:
+      "McDonald’s komandası AzProtein zavodunda istehsalat prosesinə nəzarət edirmi?",
+    answer:
+      "Bəli. McDonald’s komandası mütəmadi istehsalat sahəsini ziyarət edir və məsafədən də daim məlumat mübadiləsi aparılır. Bundan əlavə keyfiyyət və təhlükəsizlik standartlarına riayət olunması yoxlanılır.",
+    category: "Mal əti",
+  },
+  {
+    id: 9,
+    question:
+      "McDonald’s üçün xüsusi istehsal xətti və ya partiya mövcuddurmu?",
+    answer:
+      "Bəli, McDonald’s üçün sümükdən ayırma sexində ayrıca istehsal xətti fəaliyyət göstərir.",
+    category: "Mal əti",
+  },
+  {
+    id: 10,
+    question:
+      "McDonald’s üçün nəzərdə tutulan məhsullar xüsusi şəkildə nişanlanırmı?",
+    answer:
+      "Bəli, məhsullar həm yerli qanunvericiliyin, həm də beynəlxalq qida etiketləmə tələblərinə uyğun olaraq ayrıca nişanlanır.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 11,
+    question:
+      "Ətin emalından qablaşdırılmasınadək bütün mərhələlər yalnız Azərbaycanda həyata keçirilirmi?",
+    answer:
+      "Bəli, bütün mərhələlər ölkə daxilində həyata keçirilir.",
+    category: "Mal əti",
+  },
+  {
+    id: 12,
+    question:
+      "İstehsalat sahəsi hansı sertifikatlara malikdir? (məsələn, ISO, HACCP, Halal)",
+    answer:
+      "Zavod aşağıdakı sertifikatlara malikdir: ISO 22000 (verilmə tarixi: 26.09.2023), HACCP sistemi, Halal sertifikatı.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 13,
+    question: "Laborator analizlər hansı tezliklə aparılır?",
+    answer: "Hər gün.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 14,
+    question: "Halal sertifikatı varmı və kim tərəfindən verilib?",
+    answer:
+      "Bəli, var. “AzəSERT HALAL” təşkilatı tərəfindən, 24.10.2024-cü il tarixində verilib.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 15,
+    question: "Ət halaldırmı?",
+    answer:
+      "Bəli, McDonald’s restoranlarında təqdim olunan mal əti Halal qaydalarına tam uyğun şəkildə hazırlanır. Kəsim prosesi İslam qaydalarına uyğun həyata keçirilir.",
+    category: "Mal əti",
+  },
+  {
+    id: 16,
+    question:
+      "Ət məhsullarının zavoddan restoranlara daşınmasına hansı qurum cavabdehdir?",
+    answer:
+      "Məhsullar əvvəlcə xüsusi soyuducu yük avtomobilləri ilə zavoddan anbara daşınır. Daha sonra isə restoranların sifarişlərinə əsasən anbardan restoranlara çatdırılır.",
+    category: "Mal əti",
+  },
+  {
+    id: 17,
+    question: "Soyuq zəncir (cold chain) boyunca temperatur necə qorunur?",
+    answer:
+      "Bütün soyuq zəncir prosesi nəzarətdə saxlanılır. Məhsul anbara və restoranlara çatdırıldıqda daxili temperatur yoxlanılır. Bu, HACCP və təhlükəsizlik tələblərinə uyğun icra olunur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 18,
+    question:
+      "McDonald’s mal əti burgerlərinə nə daxildir və onlar necə hazırlanır?",
+    answer:
+      "Burgerlərimiz yalnız 100% mal ətindən hazırlanır. Ət bütöv şəkildə götürülür, sadəcə ətçəkən maşından keçirilir və standartlara uyğun bişirilir.",
+    category: "Mal əti",
+  },
+  {
+    id: 19,
+    question: "Mal əti kotletlərinin tərkibində soğan varmı?",
+    answer:
+      "Xeyr. Kotletlərin tərkibinə bişirmə zamanı soğan əlavə olunmur. Yalnız bəzi burgerlərə bişdikdən sonra bir çimdik duz, istiot və az miqdarda doğranmış soğan əlavə edilə bilər.",
+    category: "Mal əti",
+  },
+  {
+    id: 20,
+    question: "Burgerlərdə donuz əti varmı?",
+    answer:
+      "Xeyr. McDonald’s Azərbaycan restoranlarında təqdim olunan heç bir məhsulda donuz əti yoxdur. Qonaqların inamını təmin etmək üçün bütün məhsullar bu prinsipə əməl edir.",
+    category: "Mal əti",
+  },
+  {
+    id: 21,
+    question: "Toyuq haradan alınır?",
+    answer:
+      "McDonald’s Azərbaycan bir sıra ölkələrdən, o cümlədən Almaniya, Macarıstan, Türkiyə, Ukrayna və digər ölkələrdən olan sertifikatlaşdırılmış təchizatçılardan toyuq məhsulları alır.",
+    category: "Toyuq",
+  },
+  {
+    id: 22,
+    question: "McChicken® burgeri üçün mayonez və kahı haradan alınır?",
+    answer:
+      "McChicken® burgerində istifadə olunan kahı 100% Azərbaycanda istehsal olunur və “A Agro” şirkətindən alınır. Sous isə standartlara uyğun tədarük edilir.",
+    category: "Toyuq",
+  },
+  {
+    id: 23,
+    question:
+      "Məhsulda 100% toyuq əti istifadə olunursa, toyuğun digər hissələri hara gedir?",
+    answer:
+      "McDonald’s bütünlükdə toyuq və ya emal olunmamış toyuq əti almır. Biz hazır toyuq məhsullarını təchizatçılardan alırıq və hər məhsul öz standartına uyğun hazırlanır.",
+    category: "Toyuq",
+  },
+  {
+    id: 24,
+    question: "Sənaye təsərrüfatlarından ət alırsınız?",
+    answer:
+      "Biz heyvanların rifahına xüsusi önəm veririk. Təchizat zəncirimizdə istifadə olunan bütün ətlər yüksək standartlara uyğun təsdiqlənmiş mənbələrdən əldə edilir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 25,
+    question: "Çiken McNuggets® tərkibinə hansı inqrediyentlər daxildir?",
+    answer:
+      "Çiken McNuggets® 100% toyuq filesindən hazırlanır. Əlavə olaraq çörək qırıntıları, xəmir, ədviyyatlar və qızartmaq üçün bitki yağı istifadə olunur.",
+    category: "Toyuq",
+  },
+  {
+    id: 26,
+    question:
+      "Məhsullarınızda mexaniki yolla ayrılmış ət istifadə olunur?",
+    answer:
+      "Menyuya yalnız 100% təmizlənmiş toyuq əti daxildir. Bütün məhsullar sümükdən tam təmizlənmiş toyuq ətindən hazırlanır. Biz heç bir halda mexaniki ayrılmış ət istifadə etmirik.",
+    category: "Toyuq",
+  },
+  {
+    id: 27,
+    question: "Çiken McNuggets® qlütensizdir?",
+    answer:
+      "Çiken McNuggets® çörək qırıntılarında buğda unu ehtiva etdiyi üçün qlütensiz deyil.",
+    category: "Toyuq",
+  },
+  {
+    id: 28,
+    question: "Kartof fridə süd, soya və ya yumurta var?",
+    answer:
+      "Kartof fridə süd, soya və ya yumurta yoxdur. O, bu inqrediyentləri ehtiva edən məhsullardan ayrı yağda hazırlanır.",
+    category: "Kartof fri",
+  },
+  {
+    id: 29,
+    question: "Kartof fri şəkər ehtiva edir?",
+    answer:
+      "Kartof fridə təbii şəkildə az miqdarda şəkər olur ki, bu da ona qızılı rəng verir. Orta porsiyada təxminən 1 qram şəkər olur.",
+    category: "Kartof fri",
+  },
+  {
+    id: 30,
+    question: "Kartof frinin neçə faizi kartofdur?",
+    answer:
+      "Kartof fri hidrogenləşdirilməmiş bitki yağında qızardılır və qızartma zamanı bir hissəsi yağı hopur. Beləliklə, hazır məhsulun təqribən 86%-i kartofdan ibarətdir.",
+    category: "Kartof fri",
+  },
+  {
+    id: 31,
+    question:
+      "Allergenlər haqqında ən son məlumat haradan əldə etmək olar?",
+    answer:
+      "McDonald’s Azərbaycan-da təqdim olunan bütün yeməklərlə bağlı allergen məlumatını korporativ veb saytımızdakı menyu səhifəsində və restoranlarda əldə etmək olar.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 32,
+    question:
+      "Məhsullarınızda E vitamini, əlavələr və ya konservantlar var?",
+    answer:
+      "Əlavələr, o cümlədən konservantlar yalnız məhsulun təhlükəsizliyi və keyfiyyətini təmin etmək üçün zəruri hallarda və təhlükəsizlik normalarına uyğun istifadə olunur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 33,
+    question: "McDonald’s-da şəxsi gigiyena qaydaları hansılardır?",
+    answer:
+      "McDonald’s-da bir sıra ciddi gigiyena qaydaları mövcuddur: xəstəlik zamanı işləməyə icazə yoxdur, saç örtüyü məcburidir və əllər mütəmadi yuyulur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 34,
+    question: "Qızartma üçün palma yağı istifadə olunur?",
+    answer:
+      "Xeyr. Qızartma üçün yalnız günəbaxan yağı istifadə olunur.",
+    category: "Kartof fri",
+  },
+  {
+    id: 35,
+    question: "Süd haradan gətirilir?",
+    answer:
+      "Süd yerli “Milla” şirkəti tərəfindən təmin olunur və McDonald’s-ın qlobal partnyoru tərəfindən sertifikatlaşdırılıb.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 36,
+    question:
+      "Menyuda qlobal şəkildə standartlaşdırılmış məhsullar varmı?",
+    answer:
+      "Bəli, menyunun əsas hissəsini təşkil edən bəzi məhsullar dünyada standartlaşdırılıb. Bunlara Big Mac®, Cheeseburger, Hamburger, Çiken McNuggets® və Kartof fri daxildir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 37,
+    question: "Təchizatçılarınız kimlərdir?",
+    answer:
+      "Biz etibarlı təchizatçılarla uzunmüddətli tərəfdaşlıq qurmuşuq. Onlar menyu üçün inqrediyentləri və biznes fəaliyyətimiz üçün zəruri materialları təqdim edirlər.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 38,
+    question: "GMO inqrediyentlərindən istifadə edirsiniz?",
+    answer:
+      "Bizim siyasətimiz McDonald’s məhsullarında GMO (genetik modifikasiya olunmuş orqanizmlər) və inqrediyentlərin istifadəsini istisna edir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 39,
+    question: "Yağın filtrasiya prosesi necə aparılır?",
+    answer:
+      "McDonald’s Azərbaycan restoranlarında fritözlər hər gün standartlara uyğun şəkildə filtrasiya olunur. Filtrasiyadan sonra avadanlıq və yağın vəziyyəti yoxlanılır.",
+    category: "Kartof fri",
+  },
+  {
+    id: 40,
+    question:
+      "Süd kokteylləri üçün istifadə olunan süd və qaymaq pastərizə olunurmu?",
+    answer:
+      "Bəli, Azərbaycanda süd və qaymaq pastərizə olunur və yalnız bundan sonra süd kokteyllərinin hazırlanmasında istifadə olunur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 41,
+    question: "Zavodlarınız haradadır?",
+    answer:
+      "McDonald’s-ın məhsul istehsalı üçün özünə məxsus zavodları yoxdur. Biz restoran kimi fəaliyyət göstəririk və məhsulları təsdiqlənmiş təchizatçılardan alırıq.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 42,
+    question: "Bütün süd məhsullarınızda təzə süd istifadə olunur?",
+    answer:
+      "Bəli, içkilərimiz, süd kokteyllərimiz və dondurmalarımızda istifadə olunan süd yerli “Milla” şirkətindən alınır və təzədir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 43,
+    question: "Yağın filtrasiyası necə həyata keçirilir?",
+    answer:
+      "Yağın keyfiyyətini qorumaq və yemək qalığını çıxarmaq üçün fritözlərdə mütəmadi olaraq xüsusi avadanlıqla filtrasiya aparılır.",
+    category: "Kartof fri",
+  },
+  {
+    id: 44,
+    question: "Artıq yeməklərlə nə edirsiniz?",
+    answer:
+      "Satış həcmi gün ərzində diqqətlə izlənilir ki, yalnız tələb olunan qədər yemək hazırlansın. Bu, israfın qarşısını alır və məhsul itkilərini minimuma endirir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 45,
+    question: "Hansı qəhvə dənələrindən istifadə edirsiniz?",
+    answer:
+      "McCafé® və McDonald’s içkiləri üçün yalnız yüksək keyfiyyətli, Rainforest Alliance tərəfindən sertifikatlaşdırılmış qəhvə dənələrindən istifadə olunur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 46,
+    question:
+      "McDonald’s restoranlarında təmizlik standartları hansılardır?",
+    answer:
+      "Təmizliyə ciddi yanaşırıq. Hər restoranda xüsusi təlim keçmiş əməkdaşlar yemək zalının, o cümlədən uşaqlar üçün olan sahələrin təmizliyinə nəzarət edir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 47,
+    question:
+      "McDonald’s-da hansı keyfiyyətə nəzarət sistemləri mövcuddur?",
+    answer:
+      "Təchizatdan başlayaraq yeməklərin hazırlanması və təqdimatına qədər hər mərhələdə keyfiyyətə nəzarət sistemlərimiz mövcuddur. Bu sistemlər həm yerli, həm də beynəlxalq standartlara əsaslanır.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 48,
+    question: "Avadanlıqlarınız mütəmadi təmizlənir?",
+    answer:
+      "Bəli, bütün restoranlarımızda planlı texniki qulluq qrafiki var. Mətbəx avadanlıqları gündəlik, həftəlik və aylıq olaraq təmizlənir və yoxlanılır.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 49,
+    question:
+      "Tərəvəzlər haradan gətirilir və onlar orqanikdirmi?",
+    answer:
+      "Pomidor, soğan, kahı və s. daxil olmaqla bütün tərəvəzlər Azərbaycanda yetişdirilir və yerli tərəfdaşımız “A Agro” tərəfindən təmin olunur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 50,
+    question: "Balıq məhsullarınızda hansı balıqdan istifadə olunur?",
+    answer: "Balıq məhsullarımız mintay balığından hazırlanır.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 51,
+    question: "GMO məhsullardan istifadə edirsiniz?",
+    answer:
+      "Xeyr, McDonald’s Azərbaycan genetik modifikasiya olunmuş məhsul və inqrediyentlərdən istifadə etmir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 52,
+    question: "Yeməklər necə hazırlanır?",
+    answer:
+      "Yeməklər yüksək gigiyena və qida təhlükəsizliyi standartlarına uyğun hazırlanır. Bütün əməkdaşlar işə başladığı gündən etibarən təlimlərdən keçir.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 53,
+    question: "Məhsullar hormon ehtiva edir?",
+    answer:
+      "Xeyr, McDonald’s-ın istifadə etdiyi ətlər hormon ehtiva etmir. Böyümə hormonları və ya antibiotiklər verilmiş heyvanlardan alınan ətlər istifadə olunmur.",
+    category: "Əlavə suallar",
+  },
+  {
+    id: 54,
+    question:
+      "Bütün mətbəx əməkdaşları baş geyimi taxmalıdır?",
+    answer:
+      "Bəli, mətbəxdə çalışan bütün əməkdaşlar, o cümlədən menecerlər, yemək hazırlanması zamanı mütləq baş geyimi taxmalıdırlar.",
+    category: "Əlavə suallar",
+  },
+];
